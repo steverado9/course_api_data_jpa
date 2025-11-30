@@ -1,0 +1,13 @@
+----------------------------------------------------------------
+Sat Nov 29 20:33:21 WAT 2025:
+Booting Derby version The Apache Software Foundation - Apache Derby - 10.16.1.1 - (1901046): instance a816c00e-019a-d11b-07be-0000015ed948 
+on database directory memory:C:\Users\USER\IdeaProjects\course-api-data-jpa\c83b0db3-dafe-498d-9f18-25ed6f619639 with class loader jdk.internal.loader.ClassLoaders$AppClassLoader@18b4aac2 
+Loaded from file:/C:/Users/USER/.m2/repository/org/apache/derby/derby/10.16.1.1/derby-10.16.1.1.jar
+java.vendor=Oracle Corporation
+java.runtime.version=24.0.1+9-30
+user.dir=C:\Users\USER\IdeaProjects\course-api-data-jpa
+os.name=Windows 11
+os.arch=amd64
+os.version=10.0
+derby.system.home=null
+Database Class Loader started - derby.database.classpath=''
