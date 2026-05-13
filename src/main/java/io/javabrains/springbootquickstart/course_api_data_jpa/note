@@ -1,0 +1,49 @@
+How to integrate payment Gateway
+To implement Flutterwave payments in a Spring Boot application,
+you generally follow a flow where the backend initializes the transaction,
+the frontend collects payment, and the backend verifies the status
+1)Choose a payment gateway(Flutterwave)
+2)Register on the platform and optain API keys
+3)Add dependencies in your pom.xml
+4)Configure API keys
+5)Store API keys securely
+6)Implement payment end point
+7)Create controller to handle payment request
+8)Test the payment in test mode before switching to live mode
+
+Flutterwave's payment flow works as follows:
+Make a server-side request to our create payment endpoint.
+We’ll return a link to a payment page. Simply redirect your customer to this link to complete their payment.
+Once the transaction is completed, we’ll redirect the customer back to your site.
+web: https://developer.flutterwave.com/v3.0.0/docs/flutterwave-standard-1
+
+
+
+    Spring boot quick start
+Spring boot is a bootstrap or a way to quickly start spring project.
+
+What is spring boot
+Spring is the spring framework, and it helps us write java applications
+
+Spring boot makes it easy to create stand-alone, production-grade soring based applications that you can just run.
+
+Maven:This lets you declare all the dependencies you want in a single file. and the single file is your pom.xml
+Maven is a build independency management tool
+
+The <Parent> tag used in our pom.xml is telling the computer that our project is a child of the parent element.
+The child inherits all the spring boot configuration from the parent
+@SpringBootApplication: This annotation tells spring boot that this is the starting point of our application
+@Restcontroller: This annotation is used on a class and this means we can have a method in this class that maps to a particular request.
+What ever we return in the methods we automatically be converted to json because of this annotation.
+@RequestMapping: This annotation can be used on the method and it takes a parameter of where the url should map to.
+This annotation maps to Get by default, for other types of request, you have to specify.
+
+    Resources and standard naming convention
+Get     /topics     Get all topics
+Get     /topics.id  Gets the topic
+POST    /topics     Create a new topic
+PUT     /topics/id  Update the topic
+DELETE  /topics/id  Delete the topic
+
+@Autowired : This annotation is used to inject a dependency
+@PathVariable: get the variable from the url that is inside a {}

@@ -14,7 +14,7 @@ public class TopicController {
 
     @RequestMapping("/topics")
     public List<Topic> getAllTopics() {
-        return topicService.getAllTOpics();
+        return topicService.getAllTopics();
     }
 
     @RequestMapping("/topics/{id}") //ps id can be any name

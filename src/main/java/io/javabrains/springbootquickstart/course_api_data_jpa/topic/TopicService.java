@@ -20,7 +20,7 @@ public class TopicService {
                 new Topic("Javascript", "Javascript Framework", "Javascript Framework description")
         ));
 
-    public List<Topic> getAllTOpics() {
+    public List<Topic> getAllTopics() {
         List<Topic> topics = new ArrayList<>();
         topicRepository.findAll().forEach(topics::add);
         return topics;
