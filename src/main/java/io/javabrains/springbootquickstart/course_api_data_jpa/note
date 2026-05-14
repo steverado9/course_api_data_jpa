@@ -1,24 +1,3 @@
-How to integrate payment Gateway
-To implement Flutterwave payments in a Spring Boot application,
-you generally follow a flow where the backend initializes the transaction,
-the frontend collects payment, and the backend verifies the status
-1)Choose a payment gateway(Flutterwave)
-2)Register on the platform and optain API keys
-3)Add dependencies in your pom.xml
-4)Configure API keys
-5)Store API keys securely
-6)Implement payment end point
-7)Create controller to handle payment request
-8)Test the payment in test mode before switching to live mode
-
-Flutterwave's payment flow works as follows:
-Make a server-side request to our create payment endpoint.
-We’ll return a link to a payment page. Simply redirect your customer to this link to complete their payment.
-Once the transaction is completed, we’ll redirect the customer back to your site.
-web: https://developer.flutterwave.com/v3.0.0/docs/flutterwave-standard-1
-
-
-
     Spring boot quick start
 Spring boot is a bootstrap or a way to quickly start spring project.
 
@@ -34,7 +13,7 @@ The <Parent> tag used in our pom.xml is telling the computer that our project is
 The child inherits all the spring boot configuration from the parent
 @SpringBootApplication: This annotation tells spring boot that this is the starting point of our application
 @Restcontroller: This annotation is used on a class and this means we can have a method in this class that maps to a particular request.
-What ever we return in the methods we automatically be converted to json because of this annotation.
+Whatever we return in the methods we automatically be converted to json because of this annotation.
 @RequestMapping: This annotation can be used on the method and it takes a parameter of where the url should map to.
 This annotation maps to Get by default, for other types of request, you have to specify.
 
@@ -47,3 +26,28 @@ DELETE  /topics/id  Delete the topic
 
 @Autowired : This annotation is used to inject a dependency
 @PathVariable: get the variable from the url that is inside a {}
+
+When you are making a POST request and you send a json in the body,
+Go to the header and set the Content-Type to application/json.
+
+start.spring.io helps you bootstrap your spring project by adding all the necessary dependencies.
+
+    Applications.properties/yml
+To know what to add to your applications.yml, on the spring website, you will see
+Common application properties
+https://docs.spring.io/spring-boot/docs/1.1.6.RELEASE/reference/html/common-application-properties.html
+
+    Spring Datajpa
+JPA- java persistence Api: this uses orm(object relational mapping) to connect to the database,
+that is the framework helps you talk to the database without us having to write queries.
+Jpa is a way to use orm/is the api that lets you configure your entity classes and give it to a framework that does the rest
+
+topic::add - This is a method reference, we are referencing a method
+repository.save does both save and update, if there is no data found for that id, it saves, if there is,it updates it.
+
+    Many to one relationship
+many items can have one of that field
+This is used as a foreign key to join two tables together
+
+    Custom methods
+When you create a custom method for the repository, it should start with "findBy"

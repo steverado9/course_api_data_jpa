@@ -14,11 +14,11 @@ public class TopicService {
     @Autowired
     private TopicRepository topicRepository;
 
-    private List<Topic> topics = new ArrayList<>(Arrays.asList(
-            new Topic("Spring", "Spring Framework", "Spring Framework description"),
-                new Topic("Java", "Core Java ", "Core Java description"),
-                new Topic("Javascript", "Javascript Framework", "Javascript Framework description")
-        ));
+//    private List<Topic> topics = new ArrayList<>(Arrays.asList(
+//            new Topic("Spring", "Spring Framework", "Spring Framework description"),
+//                new Topic("Java", "Core Java ", "Core Java description"),
+//                new Topic("Javascript", "Javascript Framework", "Javascript Framework description")
+//        ));
 
     public List<Topic> getAllTopics() {
         List<Topic> topics = new ArrayList<>();
